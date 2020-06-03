@@ -3,9 +3,7 @@ Images can be added and placed on the _left_, _right_, _center_ and _fit_ positi
 ```
 {% include image-left name="spirals" image_path="/images/readme/spirals.png" %}
 ```
-<p align="center">
-	<img src"https://github.com/imagej/imagej.github.io/blob/jekyll-prototype/images/readme/image-left.png">
-</p>
+![Image left](https://github.com/imagej/imagej.github.io/blob/jekyll-prototype/images/readme/image-left.png)
 
 Replace `image-left` with:
 
